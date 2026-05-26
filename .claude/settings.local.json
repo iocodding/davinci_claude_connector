@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__elgato-lights__red_light",
+      "Bash(Get-ChildItem -Path \"D:\\\\100 Startup Challannge\\\\Startups\\\\davinci_resolve_mcp\\\\davinci_mcp\" -Recurse -Force)",
+      "Bash(Select-Object -Property FullName)",
+      "Bash(Sort-Object FullName)",
+      "Bash(Format-Table -AutoSize)",
+      "mcp__elgato-lights__green_light",
+      "Bash(npm install *)",
+      "Bash(node test.js)"
+    ]
+  }
+}
